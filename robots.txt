@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://diegofren.github.io/Pag-WEB-ed2/sitemap.xml
