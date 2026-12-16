@@ -2,6 +2,7 @@
 <html lang="es-PE">
 <head>
   <meta charset="utf-8">
+  <!-- Andén de cal · Stitch assets/0ad87546f704472caeffbd6c1a5f89c8 -->
   <script>
     try {
       if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -14,33 +15,29 @@
   <meta name="description" content="Cooperativa de taxis rurales en Cusco. Unidades identificadas, rutas preestablecidas y boleto como comprobante. Así funciona Ñan Amarillo.">
   <link rel="canonical" href="https://diegofren.github.io/Pag-WEB-ed2/cooperativa.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#16130f">
+  <meta name="theme-color" content="#1c1612">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_PE">
   <meta property="og:site_name" content="Ñan Amarillo">
   <meta property="og:title" content="Cooperativa de taxis rurales en Cusco | Ñan Amarillo">
-  <meta property="og:description" content="Socios transportistas, ruta publicada y ticket prepago. El amarillo es la seña de la unidad.">
+  <meta property="og:description" content="El socio maneja. La cooperativa responde por la ruta, la tarifa y el turno.">
   <meta property="og:url" content="https://diegofren.github.io/Pag-WEB-ed2/cooperativa.html">
-  <meta property="og:image" content="https://diegofren.github.io/Pag-WEB-ed2/assets/taxi-insignia.jpg">
+  <meta property="og:image" content="https://diegofren.github.io/Pag-WEB-ed2/assets/unidad-amarilla.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" hreflang="es-PE" href="https://diegofren.github.io/Pag-WEB-ed2/cooperativa.html">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://diegofren.github.io/Pag-WEB-ed2/"},
-      {"@type": "ListItem", "position": 2, "name": "Cooperativa", "item": "https://diegofren.github.io/Pag-WEB-ed2/cooperativa.html"}
-    ]
-  }
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Inicio","item":"https://diegofren.github.io/Pag-WEB-ed2/"},
+    {"@type":"ListItem","position":2,"name":"Cooperativa","item":"https://diegofren.github.io/Pag-WEB-ed2/cooperativa.html"}
+  ]}
   </script>
 </head>
-<body>
+<body class="anden">
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <div class="route-progress" aria-hidden="true"><span id="route-bar"></span></div>
   <div class="utility">
@@ -54,10 +51,7 @@
     <div class="wrap header-bar">
       <a class="brand" href="index.html">
         <img src="assets/mark.svg" alt="" width="36" height="36">
-        <span>
-          <strong>Ñan Amarillo</strong>
-          <small>Cooperativa de taxis · Cusco</small>
-        </span>
+        <span><strong>Ñan Amarillo</strong><small>Cooperativa de taxis · Cusco</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">
         <span class="burger" aria-hidden="true"></span>
@@ -71,27 +65,28 @@
       </nav>
     </div>
   </header>
-
   <main id="contenido">
-    <header class="page-head">
-      <div class="wrap">
-        <nav class="crumbs" aria-label="Miga de pan">
-          <a href="index.html">Inicio</a>
-          <span aria-hidden="true">/</span>
-          <span>Cooperativa</span>
-        </nav>
+    <header class="page-hero">
+      <div>
+        <nav class="crumbs" aria-label="Miga de pan"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Cooperativa</span></nav>
+        <p class="eyebrow">Ñan es camino</p>
         <h1>Una cooperativa de taxis, no un carro que pasa.</h1>
         <p class="lede">En quechua, ñan es camino. El amarillo es la seña. Ñan Amarillo junta socios transportistas que cubren zonas rurales del Cusco con la misma regla: ruta preestablecida, turno publicado y pasaje pagado en ventanilla.</p>
       </div>
+      <figure class="shot">
+        <div class="shot-frame">
+          <img src="assets/unidad-amarilla.jpg" width="1280" height="720" alt="Unidad amarilla de Ñan Amarillo junto a un muro de piedra en el Cusco" fetchpriority="high">
+        </div>
+      </figure>
     </header>
 
     <section class="section">
       <div class="wrap story">
-        <figure class="frame">
-          <div class="photo-stage">
-            <img src="assets/taxi-insignia.jpg" width="1152" height="864" alt="Taxi amarillo de Ñan Amarillo junto a un muro de piedra en el Cusco" loading="lazy">
+        <figure class="shot reveal">
+          <div class="shot-frame">
+            <img src="assets/taxi-insignia.jpg" width="1152" height="864" alt="Taxi amarillo de la cooperativa en calle de piedra, seña para reconocer la unidad" loading="lazy">
           </div>
-          <figcaption class="caption">La seña no es un adorno. Si la unidad no lleva el amarillo de la cooperativa, no es este servicio.</figcaption>
+          <figcaption>La seña no es un adorno. Si la unidad no lleva el amarillo de la cooperativa, no es este servicio.</figcaption>
         </figure>
         <div class="prose reveal">
           <p>El carro es del socio. La ruta no. Eso es lo que cambia frente al taxi informal que espera en una esquina y cobra según quién suba, si llueve o si el pueblo queda “un poco más arriba”.</p>
@@ -130,8 +125,9 @@
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap section">
+    <section class="quote-band">
+      <img src="assets/feria-andina.jpg" width="1152" height="864" alt="Feria andina a la que llega el cupo compartido de la cooperativa" loading="lazy">
+      <div class="wrap quote-inner">
         <p class="manifesto">El socio maneja. La cooperativa responde por la ruta, la tarifa y el turno.</p>
         <p class="note">Eso le sirve a quien sale de madrugada de Anta o de Saylla tanto como a quien va al Valle Sagrado y quiere saber el precio antes de bajar la maleta.</p>
       </div>
@@ -156,7 +152,6 @@
       </div>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>

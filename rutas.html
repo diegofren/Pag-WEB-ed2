@@ -2,6 +2,7 @@
 <html lang="es-PE">
 <head>
   <meta charset="utf-8">
+  <!-- Andén de cal · Stitch assets/0ad87546f704472caeffbd6c1a5f89c8 -->
   <script>
     try {
       if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -14,33 +15,29 @@
   <meta name="description" content="Corredores de taxi rural desde Cusco: Valle Sagrado, Pisac, Calca, Urcos, Anta y Ccorca. Horas de salida y paradas. Consulte cupo en ventanilla.">
   <link rel="canonical" href="https://diegofren.github.io/Pag-WEB-ed2/rutas.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#16130f">
+  <meta name="theme-color" content="#1c1612">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_PE">
   <meta property="og:site_name" content="Ñan Amarillo">
   <meta property="og:title" content="Rutas de taxi rural en Cusco al Valle Sagrado | Ñan Amarillo">
   <meta property="og:description" content="Cinco corredores fijos desde Cusco, con paradas y primera salida. El pasaje se paga en ventanilla.">
   <meta property="og:url" content="https://diegofren.github.io/Pag-WEB-ed2/rutas.html">
-  <meta property="og:image" content="https://diegofren.github.io/Pag-WEB-ed2/assets/taxi-insignia.jpg">
+  <meta property="og:image" content="https://diegofren.github.io/Pag-WEB-ed2/assets/ruta-andina.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" hreflang="es-PE" href="https://diegofren.github.io/Pag-WEB-ed2/rutas.html">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://diegofren.github.io/Pag-WEB-ed2/"},
-      {"@type": "ListItem", "position": 2, "name": "Rutas", "item": "https://diegofren.github.io/Pag-WEB-ed2/rutas.html"}
-    ]
-  }
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Inicio","item":"https://diegofren.github.io/Pag-WEB-ed2/"},
+    {"@type":"ListItem","position":2,"name":"Rutas","item":"https://diegofren.github.io/Pag-WEB-ed2/rutas.html"}
+  ]}
   </script>
 </head>
-<body>
+<body class="anden">
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <div class="route-progress" aria-hidden="true"><span id="route-bar"></span></div>
   <div class="utility">
@@ -54,10 +51,7 @@
     <div class="wrap header-bar">
       <a class="brand" href="index.html">
         <img src="assets/mark.svg" alt="" width="36" height="36">
-        <span>
-          <strong>Ñan Amarillo</strong>
-          <small>Cooperativa de taxis · Cusco</small>
-        </span>
+        <span><strong>Ñan Amarillo</strong><small>Cooperativa de taxis · Cusco</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">
         <span class="burger" aria-hidden="true"></span>
@@ -71,102 +65,111 @@
       </nav>
     </div>
   </header>
-
   <main id="contenido">
-    <header class="page-head">
-      <div class="wrap">
-        <nav class="crumbs" aria-label="Miga de pan">
-          <a href="index.html">Inicio</a>
-          <span aria-hidden="true">/</span>
-          <span>Rutas</span>
-        </nav>
+    <header class="page-hero">
+      <div>
+        <nav class="crumbs" aria-label="Miga de pan"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Rutas</span></nav>
+        <p class="eyebrow">Cinco corredores</p>
         <h1>Rutas de taxi rural que salen de Cusco con hora y parada.</h1>
         <p class="lede">Cinco corredores preestablecidos cubren el sur, el Valle Sagrado, Pisac, Anta y el oeste alto. La unidad no arma el viaje en la puerta: sale por la lista que usted ve aquí. La <a href="pasajes.html">tarifa de cada pueblo</a> se cobra en ventanilla.</p>
       </div>
+      <figure class="shot">
+        <div class="shot-frame">
+          <img src="assets/ruta-andina.jpg" width="1280" height="720" alt="Taxi amarillo en la carretera andina, rumbo a un pueblo del corredor" fetchpriority="high">
+        </div>
+      </figure>
     </header>
 
     <section class="section" id="sur">
-      <div class="wrap reveal">
-        <h2>Corredor sur, hacia Urcos.</h2>
-        <ol class="stops">
-          <li>Cusco</li><li>San Sebastián</li><li>San Jerónimo</li><li>Saylla</li><li>Lucre</li><li>Oropesa</li><li>Andahuaylillas</li><li>Huaro</li><li>Urcos</li>
-        </ol>
-        <div class="prose" style="margin-top: 16px">
-          <p>Primera salida 05:40, última 18:10. Es el camino de quien vive en el valle sur y entra a Cusco de madrugada, y de quien vuelve con pan de Oropesa o sigue hasta Urcos. El pasaje de referencia va de S/ 4 a San Jerónimo hasta S/ 12 a Urcos.</p>
-          <p>La unidad para en los paraderos del corredor, no en cualquier esquina que se le ocurra al pasajero de atrás. Si su comunidad queda sobre esta línea, dígala en ventanilla al comprar el ticket.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-line" href="pasajes.html#sur">Tarifas del sur</a>
+      <div class="wrap corridor reveal">
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/ruta-andina.jpg" width="1280" height="720" alt="Camino de altura del corredor sur hacia Urcos" loading="lazy"></div>
+        </figure>
+        <div>
+          <p class="eyebrow">05:40 · S/ 4 a S/ 12</p>
+          <h2>Corredor sur, hacia Urcos.</h2>
+          <ol class="stops"><li>Cusco</li><li>San Sebastián</li><li>San Jerónimo</li><li>Saylla</li><li>Lucre</li><li>Oropesa</li><li>Andahuaylillas</li><li>Huaro</li><li>Urcos</li></ol>
+          <div class="prose" style="margin-top: 16px">
+            <p>Primera salida 05:40, última 18:10. Es el camino de quien vive en el valle sur y entra a Cusco de madrugada, y de quien vuelve con pan de Oropesa o sigue hasta Urcos. El pasaje de referencia va de S/ 4 a San Jerónimo hasta S/ 12 a Urcos.</p>
+            <p>La unidad para en los paraderos del corredor, no en cualquier esquina que se le ocurra al pasajero de atrás. Si su comunidad queda sobre esta línea, dígala en ventanilla al comprar el ticket.</p>
+          </div>
+          <div class="cta-row"><a class="btn btn-line" href="pasajes.html#sur">Tarifas del sur</a></div>
         </div>
       </div>
     </section>
 
     <section class="section" id="valle" style="padding-top: 0">
-      <div class="wrap reveal">
-        <h2>Valle Sagrado: Chinchero, Urubamba y Ollantaytambo.</h2>
-        <ol class="stops">
-          <li>Cusco</li><li>Poroy</li><li>Chinchero</li><li>Urubamba</li><li>Ollantaytambo</li>
-        </ol>
-        <div class="prose" style="margin-top: 16px">
-          <p>Primera salida 06:00, última 17:30. El taxi rural al Valle Sagrado de Ñan Amarillo es cupo compartido, no un auto privado por horas. Chinchero queda en S/ 15, Urubamba en S/ 20 y Ollantaytambo en S/ 25, por persona.</p>
-          <p>El domingo, día de feria en Chinchero, el corredor abre turno extra desde las 4:40. Si viaja ese día, compre el ticket temprano: el cupo se acaba antes que entre semana.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-line" href="pasajes.html#valle">Tarifas del valle</a>
+      <div class="wrap corridor reveal">
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/valle-sagrado.jpg" width="1280" height="720" alt="Valle Sagrado con terrazas y un taxi amarillo en la vía rural" loading="lazy"></div>
+        </figure>
+        <div>
+          <p class="eyebrow">06:00 · S/ 15 a S/ 25</p>
+          <h2>Valle Sagrado: Chinchero, Urubamba y Ollantaytambo.</h2>
+          <ol class="stops"><li>Cusco</li><li>Poroy</li><li>Chinchero</li><li>Urubamba</li><li>Ollantaytambo</li></ol>
+          <div class="prose" style="margin-top: 16px">
+            <p>Primera salida 06:00, última 17:30. El taxi rural al Valle Sagrado de Ñan Amarillo es cupo compartido, no un auto privado por horas. Chinchero queda en S/ 15, Urubamba en S/ 20 y Ollantaytambo en S/ 25, por persona.</p>
+            <p>El domingo, día de feria en Chinchero, el corredor abre turno extra desde las 4:40. Si viaja ese día, compre el ticket temprano: el cupo se acaba antes que entre semana.</p>
+          </div>
+          <div class="cta-row"><a class="btn btn-line" href="pasajes.html#valle">Tarifas del valle</a></div>
         </div>
       </div>
     </section>
 
     <section class="section" id="pisac" style="padding-top: 0">
-      <div class="wrap reveal">
-        <h2>Pisac, Lamay y Calca.</h2>
-        <ol class="stops">
-          <li>Cusco</li><li>Taray</li><li>Pisac</li><li>Lamay</li><li>Calca</li>
-        </ol>
-        <div class="prose" style="margin-top: 16px">
-          <p>Primera salida 06:10, última 17:40. Este corredor baja al Valle por Pisac y puede seguir hasta Calca. El pasaje de referencia es S/ 12 a Pisac y S/ 18 a Calca. El domingo de feria en Pisac también abre salida más temprano, desde las 4:40.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-line" href="pasajes.html#pisac">Tarifas de Pisac</a>
+      <div class="wrap corridor reveal">
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/feria-andina.jpg" width="1152" height="864" alt="Feria dominical de pueblo, en el corredor de Pisac y Calca" loading="lazy"></div>
+        </figure>
+        <div>
+          <p class="eyebrow">06:10 · S/ 12 a S/ 18</p>
+          <h2>Pisac, Lamay y Calca.</h2>
+          <ol class="stops"><li>Cusco</li><li>Taray</li><li>Pisac</li><li>Lamay</li><li>Calca</li></ol>
+          <div class="prose" style="margin-top: 16px">
+            <p>Primera salida 06:10, última 17:40. Este corredor baja al Valle por Pisac y puede seguir hasta Calca. El pasaje de referencia es S/ 12 a Pisac y S/ 18 a Calca. El domingo de feria en Pisac también abre salida más temprano, desde las 4:40.</p>
+          </div>
+          <div class="cta-row"><a class="btn btn-line" href="pasajes.html#pisac">Tarifas de Pisac</a></div>
         </div>
       </div>
     </section>
 
     <section class="section" id="anta" style="padding-top: 0">
-      <div class="wrap reveal">
-        <h2>Anta, Izcuchaca y Huarocondo.</h2>
-        <ol class="stops">
-          <li>Cusco</li><li>Poroy</li><li>Cachimayo</li><li>Anta</li><li>Izcuchaca</li><li>Huarocondo</li>
-        </ol>
-        <div class="prose" style="margin-top: 16px">
-          <p>Primera salida 05:50, última 17:20. El corredor oeste-valle conecta Anta con Cusco de madrugada, cuando la gente sale a mercado y a trabajo. Anta está en S/ 10 y Huarocondo en S/ 14. Poroy, compartido con otros corredores, se confirma en ventanilla según la unidad que salga primero.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-line" href="pasajes.html#anta">Tarifas de Anta</a>
+      <div class="wrap corridor reveal">
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/unidad-amarilla.jpg" width="1280" height="720" alt="Unidad amarilla de la cooperativa lista para el corredor de Anta" loading="lazy"></div>
+        </figure>
+        <div>
+          <p class="eyebrow">05:50 · S/ 10 a S/ 14</p>
+          <h2>Anta, Izcuchaca y Huarocondo.</h2>
+          <ol class="stops"><li>Cusco</li><li>Poroy</li><li>Cachimayo</li><li>Anta</li><li>Izcuchaca</li><li>Huarocondo</li></ol>
+          <div class="prose" style="margin-top: 16px">
+            <p>Primera salida 05:50, última 17:20. El corredor oeste-valle conecta Anta con Cusco de madrugada, cuando la gente sale a mercado y a trabajo. Anta está en S/ 10 y Huarocondo en S/ 14. Poroy, compartido con otros corredores, se confirma en ventanilla según la unidad que salga primero.</p>
+          </div>
+          <div class="cta-row"><a class="btn btn-line" href="pasajes.html#anta">Tarifas de Anta</a></div>
         </div>
       </div>
     </section>
 
     <section class="section" id="oeste" style="padding-top: 0">
-      <div class="wrap reveal">
-        <h2>Oeste alto, hacia Ccorca.</h2>
-        <ol class="stops">
-          <li>Cusco</li><li>Poroy</li><li>Ccorca</li>
-        </ol>
-        <div class="prose" style="margin-top: 16px">
-          <p>Primera salida 06:30, última 16:30. Ccorca y las comunidades de esa banda no están en el circuito del Valle. El pasaje de referencia es S/ 8 por persona. Es un corredor corto en mapa y largo en subida: por eso la última salida es más temprano, a las 16:30, para volver con luz.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-taxi" href="ventanilla.html">Pedir cupo para este corredor</a>
+      <div class="wrap corridor reveal">
+        <figure class="shot">
+          <div class="shot-frame"><img src="assets/taxi-insignia.jpg" width="1152" height="864" alt="Taxi amarillo insignia, seña del corredor oeste hacia Ccorca" loading="lazy"></div>
+        </figure>
+        <div>
+          <p class="eyebrow">06:30 · S/ 8</p>
+          <h2>Oeste alto, hacia Ccorca.</h2>
+          <ol class="stops"><li>Cusco</li><li>Poroy</li><li>Ccorca</li></ol>
+          <div class="prose" style="margin-top: 16px">
+            <p>Primera salida 06:30, última 16:30. Ccorca y las comunidades de esa banda no están en el circuito del Valle. El pasaje de referencia es S/ 8 por persona. Es un corredor corto en mapa y largo en subida: por eso la última salida es más temprano, a las 16:30, para volver con luz.</p>
+          </div>
+          <div class="cta-row"><a class="btn btn-taxi" href="ventanilla.html">Pedir cupo para este corredor</a></div>
         </div>
       </div>
     </section>
 
     <section class="section" style="padding-top: 0">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Lo que conviene saber antes de elegir hora.</h2>
-        </div>
+        <div class="section-head"><h2>Lo que conviene saber antes de elegir hora.</h2></div>
         <div class="faq">
           <article class="faq-item">
             <button type="button" aria-expanded="false" aria-controls="rf1" id="rb1">¿A qué hora sale el primer taxi rural desde Cusco?</button>
@@ -190,7 +193,6 @@
       </div>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>

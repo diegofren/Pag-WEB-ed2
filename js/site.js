@@ -115,6 +115,7 @@
 
     var slip = document.getElementById("boleto");
     slip.hidden = false;
+    slip.classList.add("is-live");
     slip.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
     var printBtn = document.getElementById("print-boleto");
     if (printBtn) printBtn.focus();
